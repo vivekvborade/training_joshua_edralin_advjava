@@ -1,0 +1,5 @@
+1. JVM (Java Virtual Machine) runs compiled bytecode (.class files) and makes it platform independent.
+2. JRE (Java Runtime Environment) = JVM + core class libraries; it is what you need to run Java programs.
+3. JDK (Java Development Kit) = JRE + development tools such as javac, javap, and the debugger.
+4. So you need the JDK to write and compile code, and only the JRE to run it.
+5. Relationship: JVM is inside JRE, and JRE is inside JDK.
