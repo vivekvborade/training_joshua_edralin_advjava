@@ -1,0 +1,16 @@
+College
+
+A college has departments, each with a unique name. Every teacher belongs to exactly one department. Every course is taught by exactly one teacher, and a teacher can teach several courses. A course has a unique code, a title and a credit value above zero.
+
+Students have a name and a unique email. A student can take many courses, and a course can have many students. Each enrollment may get a grade (A, B, C, D or F) once the course is finished. A student is issued one ID card with a unique card number and issue date, and no card is shared.
+
+
+
+
+
+
+Library
+
+A library has members, each with a name, a unique email and a join date. It catalogs books by ISBN, title and publication year. A book can have several authors, and an author can write several books.
+
+The library may own several physical copies of a book. Each copy has a shelf location and a status (available, damaged or lost). Members borrow copies. Each loan records the loan date, due date and return date, which is empty until the copy comes back. A due date or return date can't be before the loan date. A copy can't be on two open loans at once.
