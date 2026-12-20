@@ -1,0 +1,8 @@
+/*
+Create Two Threads
+Create two threads:
+Both threads should execute concurrently.
+Thread 2 prints numbers from 6 to 10.
+Thread 1 prints numbers from 1 to 5.
+
+*/
