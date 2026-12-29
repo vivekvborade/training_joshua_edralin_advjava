@@ -1,0 +1,1 @@
+ALTER TABLE products ADD CONSTRAINT min_price CHECK (price > 0);
